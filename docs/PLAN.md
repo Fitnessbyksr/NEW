@@ -4,7 +4,7 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 
 ## Key facts (read first)
 - Live site: https://www.fitnessbyksr.co.uk (Netlify). The live site did NOT match any GitHub branch; commit 5244609 on this branch is an exact copy of the live site taken on 2026-12-21. Always build on this branch, never on `main` (main is an old, smaller version whose homepage is a redirect to guide.html).
-- Old branch `claude/phase1-on-main` was built on `main` — do not merge it. Its useful changes (FormSubmit contact form, WhatsApp button, privacy page, CIMSPA) are being re-applied here.
+- Old branch `claude/phase1-on-main` was built on `main` — do not merge it. Its useful changes (WhatsApp, CIMSPA) were re-applied here; the live site already had a working Formspree form and a privacy policy.
 - Contact details: email ksrfitnessmanc@gmail.com, phone/WhatsApp 07399 799 359. Domain: www.fitnessbyksr.co.uk.
 - Qualifications: Level 3 PT, CIMSPA registered (not REPS). 100+ clients helped is accurate.
 - Copy style: hyphens, not em dashes. Real reviews only, word for word (see context/brand.md).
@@ -14,11 +14,11 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 - [ ] Update context/brand.md: prices are now public (it still says "do NOT advertise").
 - [ ] Set a publish folder so `context/`, `docs/`, `output/`, `.claude/` and raw photos are NOT public (context/brand.md holds internal pricing).
 - [ ] Confirm in Netlify which branch/folder is deployed, or deploy manually.
-- [ ] After going live: send a test enquiry and click FormSubmit's activation email in Gmail.
+- [ ] After going live: send a test enquiry through the contact form (Formspree) and check it reaches Gmail.
 
 ## Phases
 1. [x] Competitor research (`docs/research/competitor-research-2026-12.md`)
-2. [ ] Fix enquiries and speed: working contact form, WhatsApp/call buttons, compress images, CIMSPA, privacy, footer
+2. [x] Enquiries and speed: photos 19.4MB -> 2MB, WhatsApp/booking buttons visible immediately, CIMSPA, footer year (contact form already worked via Formspree; privacy policy already existed)
 3. [ ] Online coaching page: plans, application form, proof, FAQ
 4. [ ] January offer + urgency across the site
 5. [ ] Location pages: U.P.-style structure, local proof, new towns (Audenshaw, Dukinfield, Stalybridge, Haughton Green, Gee Cross, Reddish)

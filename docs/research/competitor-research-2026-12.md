@@ -77,7 +77,7 @@ What the strongest online coaching pages have in common:
 
 ## Gaps to close (priority order)
 
-1. **Enquiries are being lost.** The live contact form is a demo that discards messages. No WhatsApp button, phone not prominent. Competitors put a form above the fold plus WhatsApp and phone.
+1. **Enquiry capture could be stronger.** The contact form works (Formspree), but the WhatsApp button only appeared after the cookie choice and scrolling, so most visitors never saw it. Competitors put a form above the fold plus WhatsApp and phone.
 2. **Online coaching is buried** in one section of the Services page. It needs its own page, plans, application form, online results and FAQ.
 3. **Speed.** Homepage 2.3MB, Services page 8.6MB; one headshot is 7.6MB. Competitors are often heavy too, so a fast site is an easy edge on mobile and in Google.
 4. **No price signal for in-person PT.** Most rivals show "from £X" or full packages. Showing at least a starting price filters time-wasters and helps Google listings. (Decision for Kallum.)
@@ -88,7 +88,7 @@ What the strongest online coaching pages have in common:
 
 ## Recommended plan
 
-1. Fix enquiry capture (form, WhatsApp, call button) and page speed.
+1. Make WhatsApp and phone visible straight away, and fix page speed.
 2. Build a dedicated online coaching page with plans, application form and proof.
 3. Add a January offer and urgency across the site.
 4. Upgrade location pages to the U.P. structure and add new towns.
