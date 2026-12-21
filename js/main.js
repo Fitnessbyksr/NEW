@@ -228,7 +228,7 @@ function initStickyCTA() {
 function initWhatsApp() {
   const btn = document.createElement('a');
   btn.className = 'whatsapp-fab';
-  btn.href = 'https://wa.me/447399799359';
+  btn.href = 'https://wa.me/447399799359?text=' + encodeURIComponent("Hi Kallum, I'm interested in personal training");
   btn.target = '_blank';
   btn.rel = 'noopener noreferrer';
   btn.setAttribute('aria-label', 'Chat on WhatsApp');
@@ -236,7 +236,7 @@ function initWhatsApp() {
   document.body.appendChild(btn);
 
   const onScroll = () => {
-    const scrolled = window.scrollY > 400;
+    const scrolled = true;
     const footer = document.querySelector('.footer');
     const nearFooter = footer ? footer.getBoundingClientRect().top < window.innerHeight + 80 : false;
     btn.classList.toggle('show', scrolled && !nearFooter);
@@ -247,11 +247,10 @@ function initWhatsApp() {
 
 // ── Cookie consent banner ──
 (function () {
-  if (localStorage.getItem('cookieConsent')) {
-    initStickyCTA();
-    initWhatsApp();
-    return;
-  }
+  // WhatsApp and the booking button don't use cookies, so show them straight away
+  initStickyCTA();
+  initWhatsApp();
+  if (localStorage.getItem('cookieConsent')) return;
 
   const banner = document.createElement('div');
   banner.className = 'cookie-banner';
@@ -267,13 +266,20 @@ function initWhatsApp() {
 
   document.body.appendChild(banner);
   requestAnimationFrame(() => requestAnimationFrame(() => banner.classList.add('visible')));
+  const setH = () => document.body.style.setProperty('--cookie-h', banner.offsetHeight + 'px');
+  setH(); window.addEventListener('resize', setH);
+  document.body.classList.add('cookie-open');
 
   function dismiss(accepted) {
     localStorage.setItem('cookieConsent', accepted ? 'accepted' : 'declined');
     banner.classList.remove('visible');
-    setTimeout(() => { banner.remove(); initStickyCTA(); initWhatsApp(); }, 350);
+    document.body.classList.remove('cookie-open');
+    setTimeout(() => banner.remove(), 350);
   }
 
   banner.querySelector('.cookie-btn-accept').addEventListener('click', () => dismiss(true));
   banner.querySelector('.cookie-btn-decline').addEventListener('click', () => dismiss(false));
 })();
+
+// ── Footer year ──
+document.querySelectorAll(".js-year").forEach(el => { el.textContent = new Date().getFullYear(); });

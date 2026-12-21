@@ -1282,3 +1282,8 @@ p { color: var(--text-muted); line-height: 1.75; }
   .trust-bar { gap: 1rem 1.5rem; justify-content: flex-start; }
   .trust-bar .trust-item { font-size: 0.82rem; }
 }
+
+/* While the cookie banner is open, lift the floating buttons above it */
+body.cookie-open .sticky-cta-btn { bottom: calc(var(--cookie-h, 0px) + 1rem); }
+body.cookie-open .whatsapp-fab { bottom: calc(var(--cookie-h, 0px) + 4.75rem); }
+@media (min-width: 481px) { body.cookie-open .whatsapp-fab { bottom: calc(var(--cookie-h, 0px) + 5.5rem); } }

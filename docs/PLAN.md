@@ -5,7 +5,7 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 ## Key facts (read first)
 - Live site: https://www.fitnessbyksr.co.uk (Netlify). The live site did NOT match any GitHub branch; commit 5244609 on this branch is an exact copy of the live site taken on 2026-12-21. Always build on this branch, never on `main` (main is an old, smaller version whose homepage is a redirect to guide.html).
 - Old branch `claude/phase1-on-main` was built on `main` — do not merge it. Its useful changes (FormSubmit contact form, WhatsApp button, privacy page, CIMSPA) are being re-applied here.
-- Contact details: email ksrfitnessmanc@gmail.com, phone/WhatsApp 07399 700350. Domain: www.fitnessbyksr.co.uk.
+- Contact details: email ksrfitnessmanc@gmail.com, phone/WhatsApp 07399 799 359. Domain: www.fitnessbyksr.co.uk.
 - Qualifications: Level 3 PT, CIMSPA registered (not REPS). 100+ clients helped is accurate.
 - Copy style: hyphens, not em dashes. Real reviews only, word for word (see context/brand.md).
 - Brand/positioning/reviews: `context/brand.md`, `context/brand-voice.md`. Research: `docs/research/`.
