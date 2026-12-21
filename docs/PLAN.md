@@ -11,6 +11,7 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 - Brand/positioning/reviews: `context/brand.md`, `context/brand-voice.md`. Research: `docs/research/`.
 
 ## Before publishing (deployment checklist)
+- [ ] Update context/brand.md: prices are now public (it still says "do NOT advertise").
 - [ ] Set a publish folder so `context/`, `docs/`, `output/`, `.claude/` and raw photos are NOT public (context/brand.md holds internal pricing).
 - [ ] Confirm in Netlify which branch/folder is deployed, or deploy manually.
 - [ ] After going live: send a test enquiry and click FormSubmit's activation email in Gmail.
@@ -25,7 +26,19 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 7. [ ] Design polish
 8. [ ] Google Business Profile checklist for Kallum
 
-## Decisions waiting on Kallum
-- Show in-person prices (full, "from £X", or none)?
-- Online coaching price/tiers (currently £200/month; market £75-£145)?
-- January offer?
+## Decisions made (2026-12-21)
+**In-person PT prices (show on site, full prices):**
+- Pay as you go: £40 a session
+- 1 session a week: £35 a session (£140 per 4 weeks)
+- 2 sessions a week: £32.50 a session (£260 per 4 weeks)
+- 3 sessions a week: £30 a session (£360 per 4 weeks)
+- The 10-session £350 pack is dropped.
+
+**Online coaching (3 plans, 3-month minimum, delivered through Trainerize):**
+- Essentials £99/month: Trainerize training plan + fortnightly check-in
+- Coaching £149/month: weekly check-ins, nutrition, WhatsApp access
+- Hybrid £229/month: everything in Coaching + 2 in-person sessions a month at The PT Factory
+
+**January offer:** "January intake - 8 spaces." Anyone starting a 4-week block or an online plan in January gets a free personalised nutrition plan and shopping list.
+
+**Page structure:** Kallum wants the Ultimate Performance Manchester page structure (who it's for -> what you get -> local results -> how it works -> reviews -> FAQ -> offer) with his own personality and twist. Follow their structure, not their wording or design.
