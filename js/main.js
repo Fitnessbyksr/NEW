@@ -100,14 +100,12 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
       });
       if (res.ok) {
         window.location.href = 'thank-you.html';
-      } else {
-        btn.textContent = 'Something went wrong — please email directly.';
-        btn.disabled = false;
+        return;
       }
-    } catch {
-      btn.textContent = 'Something went wrong — please email directly.';
-      btn.disabled = false;
-    }
+    } catch (err) { /* fall through to a normal form post */ }
+    // Formspree's spam check (reCAPTCHA) blocks background sending, so post
+    // the form the normal way: Formspree shows its check, then sends the email.
+    form.submit();
   });
 })();
 
