@@ -14,7 +14,8 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 - [x] Update context/brand.md: prices are now public.
 - [x] /docs/ is blocked by _redirects; context/, output/, .claude/ are not on this branch.
 - [ ] Confirm in Netlify which branch/folder is deployed, or deploy manually.
-- [ ] On publish day: set sitemap lastmod 2027-01-01 entries to the real publish date.
+- [x] Sitemap lastmod set to 2026-12-21. Live site checked 2026-12-21: unchanged since our copy. All internal links OK. Unused original photos (60MB, some with phone location data) moved to docs/originals (blocked from the web).
+- [ ] Publish: the live site matches no GitHub branch, so it was probably deployed by hand. Either drag the folder from the deploy zip into Netlify > Deploys, or set Netlify's production branch to claude/website-2027.
 - [ ] After going live: send a test enquiry through the contact form (Formspree) and check it reaches Gmail.
 
 ## Phases
