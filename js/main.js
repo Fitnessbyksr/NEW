@@ -46,8 +46,15 @@
     btn.addEventListener('click', () => {
       const isOpen = item.classList.contains('open');
       // close all
-      items.forEach(i => i.classList.remove('open'));
-      if (!isOpen) item.classList.add('open');
+      items.forEach(i => {
+        i.classList.remove('open');
+        const b = i.querySelector('.faq-question');
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
     });
   });
 })();

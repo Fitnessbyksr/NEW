@@ -1338,3 +1338,20 @@ body.cookie-open .whatsapp-fab { bottom: calc(var(--cookie-h, 0px) + 4.75rem); }
 .plans-grid-4 .btn { white-space: normal; width: 100%; padding-left: 1rem; padding-right: 1rem; font-size: 0.92rem; }
 @media (max-width: 1100px) { .plans-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .plans-grid-4 { grid-template-columns: 1fr; } }
+
+/* Location pages: results strip and compact prices */
+.results-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; max-width: 960px; margin: 0 auto; }
+.result-tile { position: relative; display: block; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); }
+.result-tile img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+.result-tile span { position: absolute; left: 0.75rem; bottom: 0.75rem; background: rgba(0,0,0,0.7); color: #fff; padding: 0.25rem 0.75rem; border-radius: 999px; font-weight: 600; font-size: 0.9rem; }
+.price-mini-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; max-width: 1000px; margin: 0 auto; }
+.price-mini { position: relative; background: #fff; border-radius: var(--radius); padding: 1.5rem 1.25rem; text-align: center; box-shadow: var(--shadow); border: 2px solid transparent; }
+.price-mini h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+.price-mini-featured { border-color: var(--blue); box-shadow: var(--shadow-lg); }
+.price-mini .plan-badge { position: absolute; top: -0.75rem; left: 50%; transform: translateX(-50%); white-space: nowrap; }
+@media (max-width: 900px) { .price-mini-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.75rem; } }
+@media (max-width: 600px) { .results-strip { grid-template-columns: 1fr; max-width: 420px; } }
+.price-mini .plan-price { font-size: clamp(1.75rem, 6vw, 2.25rem); line-height: 1.1; }
+.price-mini .plan-price span { display: block; font-size: 0.85rem; font-weight: 500; color: var(--text-muted); margin-top: 0.2rem; }
+.price-mini .plan-price small { display: block; margin-top: 0.35rem; }
+@media (max-width: 600px) { .price-mini { padding: 1.5rem 0.75rem 1.25rem; } .result-tile { max-width: 340px; margin: 0 auto; } }

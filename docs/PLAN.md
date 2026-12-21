@@ -14,14 +14,15 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 - [x] Update context/brand.md: prices are now public.
 - [x] /docs/ is blocked by _redirects; context/, output/, .claude/ are not on this branch.
 - [ ] Confirm in Netlify which branch/folder is deployed, or deploy manually.
+- [ ] On publish day: set sitemap lastmod 2027-01-01 entries to the real publish date.
 - [ ] After going live: send a test enquiry through the contact form (Formspree) and check it reaches Gmail.
 
 ## Phases
 1. [x] Competitor research (`docs/research/competitor-research-2026-12.md`)
 2. [x] Enquiries and speed: photos 19.4MB -> 2MB, WhatsApp/booking buttons visible immediately, CIMSPA, footer year (contact form already worked via Formspree; privacy policy already existed)
-3. [x] Online coaching page (/online-coaching): plans, application form (Formspree), reviews, FAQ + schema, January banner; menu link on every page. Assumed from old site: after 3 months it rolls monthly with 30 days notice - confirm with Kallum.
+3. [x] Online coaching page (/online-coaching): plans, application form (Formspree), reviews, FAQ + schema, January banner; menu link on every page. After 3 months it rolls monthly with 30 days' notice (confirmed by Kallum).
 4. [x] In-person prices on /services#prices (+ schema, FAQ answer, homepage card); January banner on all pages, auto-hides after 31 Jan 2027 (data-until)
-5. [ ] Location pages: U.P.-style structure, local proof, new towns (Audenshaw, Dukinfield, Stalybridge, Haughton Green, Gee Cross, Reddish)
+5. [x] Location pages: all 6 existing pages gained How it starts, real results (Zak/Jackie/Brian), prices, local FAQ + FAQPage schema. New pages: Audenshaw, Dukinfield, Stalybridge, Haughton Green, Reddish (footer, Manchester page, sitemap). Schema address now The PT Factory, Holland Street, Denton M34 3WF (check it matches the Google Business Profile). All 25 review quotes site-wide were reworded or invented on the live site; now verbatim excerpts from real Google reviews. Gee Cross skipped (part of Hyde).
 6. [x] Technical SEO: clean canonical URLs + sitemap; _redirects for old URLs (/faqs, /home, old GLP-1 blog, old weight-loss page); /docs blocked (404); /coach noindex (it only stores data in the visitor's own browser); _headers caching + security; robots.txt. Review stars skipped: Google ignores self-published reviews for local businesses.
 7. [ ] Design polish
 8. [ ] Google Business Profile checklist for Kallum
