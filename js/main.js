@@ -81,6 +81,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   if (!form) return;
   form.addEventListener('submit', async e => {
     e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
     const btn = form.querySelector('[type="submit"]');
     btn.textContent = 'Sending…';
     btn.disabled = true;
@@ -207,11 +208,13 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 // ── Sticky CTA button ──
 function initStickyCTA() {
   const path = window.location.pathname.split('/').pop() || 'index.html';
-  if (path === 'contact.html') return;
+  if (path === 'contact.html' || path === 'contact') return;
 
   const wrap = document.createElement('div');
   wrap.className = 'sticky-cta-btn';
-  wrap.innerHTML = '<a href="contact.html">Book free consultation</a>';
+  wrap.innerHTML = document.getElementById('apply')
+    ? '<a href="#apply">Apply for January</a>'
+    : '<a href="contact.html">Book free consultation</a>';
   document.body.appendChild(wrap);
 
   const onScroll = () => {
@@ -283,3 +286,11 @@ function initWhatsApp() {
 
 // ── Footer year ──
 document.querySelectorAll(".js-year").forEach(el => { el.textContent = new Date().getFullYear(); });
+
+// ── Plan buttons pre-select the plan in the application form ──
+document.querySelectorAll('[data-plan]').forEach(a => {
+  a.addEventListener('click', () => {
+    const sel = document.getElementById('ap-plan');
+    if (sel) sel.value = a.dataset.plan;
+  });
+});
