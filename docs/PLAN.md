@@ -18,7 +18,7 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 - [x] PUBLISHED 2026-12-21 16:26 UTC via Netlify API (deploy 6b29532402a2a552e95ccfd0, site capable-cascaron-cf, id 57d64d2e-3c39-4ffe-bdcf-181ad32f703c). Netlify is NOT linked to GitHub (Netlify Drop site). How to publish next time: build a zip of claude/website-2027 without docs/ and *.md, then POST it to api.netlify.com/api/v1/sites/<id>/deploys (token saved as a network secret on the fitnessbyksr-website environment). Previous live version (10 Jun 2026) can be restored in Netlify > Deploys.
 - [ ] Next: Kallum's new photos (swap the dark hero photo).
 - [ ] Note: guide.fitnessbyksr.co.uk (GitHub Pages) shows a github.io certificate - security warning. Not linked from the main site.
-- [ ] After going live: send a test enquiry through the contact form (Formspree) and check it reaches Gmail.
+- [x] Contact form tested live 2026-12-21: email arrived. (Formspree reCAPTCHA blocked AJAX; forms now fall back to a normal post. Optional: turn reCAPTCHA off in Formspree for the smoother thank-you page flow.)
 
 ## Phases
 1. [x] Competitor research (`docs/research/competitor-research-2026-12.md`)
