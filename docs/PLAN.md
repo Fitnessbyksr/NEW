@@ -19,7 +19,7 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 ## Phases
 1. [x] Competitor research (`docs/research/competitor-research-2026-12.md`)
 2. [x] Enquiries and speed: photos 19.4MB -> 2MB, WhatsApp/booking buttons visible immediately, CIMSPA, footer year (contact form already worked via Formspree; privacy policy already existed)
-3. [ ] Online coaching page: plans, application form, proof, FAQ
+3. [x] Online coaching page (/online-coaching): plans, application form (Formspree), reviews, FAQ + schema, January banner; menu link on every page. Assumed from old site: after 3 months it rolls monthly with 30 days notice - confirm with Kallum.
 4. [ ] January offer + urgency across the site
 5. [ ] Location pages: U.P.-style structure, local proof, new towns (Audenshaw, Dukinfield, Stalybridge, Haughton Green, Gee Cross, Reddish)
 6. [ ] Technical SEO: redirects for old URLs, hide /coach, consistent URLs, review schema, sitemap
