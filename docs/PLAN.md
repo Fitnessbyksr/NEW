@@ -12,7 +12,7 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 
 ## Before publishing (deployment checklist)
 - [x] Update context/brand.md: prices are now public.
-- [ ] Set a publish folder so `context/`, `docs/`, `output/`, `.claude/` and raw photos are NOT public (context/brand.md holds internal pricing).
+- [x] /docs/ is blocked by _redirects; context/, output/, .claude/ are not on this branch.
 - [ ] Confirm in Netlify which branch/folder is deployed, or deploy manually.
 - [ ] After going live: send a test enquiry through the contact form (Formspree) and check it reaches Gmail.
 
@@ -22,7 +22,7 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 3. [x] Online coaching page (/online-coaching): plans, application form (Formspree), reviews, FAQ + schema, January banner; menu link on every page. Assumed from old site: after 3 months it rolls monthly with 30 days notice - confirm with Kallum.
 4. [x] In-person prices on /services#prices (+ schema, FAQ answer, homepage card); January banner on all pages, auto-hides after 31 Jan 2027 (data-until)
 5. [ ] Location pages: U.P.-style structure, local proof, new towns (Audenshaw, Dukinfield, Stalybridge, Haughton Green, Gee Cross, Reddish)
-6. [ ] Technical SEO: redirects for old URLs, hide /coach, consistent URLs, review schema, sitemap
+6. [x] Technical SEO: clean canonical URLs + sitemap; _redirects for old URLs (/faqs, /home, old GLP-1 blog, old weight-loss page); /docs blocked (404); /coach noindex (it only stores data in the visitor's own browser); _headers caching + security; robots.txt. Review stars skipped: Google ignores self-published reviews for local businesses.
 7. [ ] Design polish
 8. [ ] Google Business Profile checklist for Kallum
 

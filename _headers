@@ -1,0 +1,15 @@
+# Private coach dashboard: keep it out of Google
+/coach/*
+  X-Robots-Tag: noindex, nofollow
+
+# Photos rarely change: let browsers cache them for 30 days
+/*.webp
+  Cache-Control: public, max-age=2592000
+/*.png
+  Cache-Control: public, max-age=2592000
+
+# Basic security headers
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN

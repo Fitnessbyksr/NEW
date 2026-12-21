@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /coach/
+Disallow: /docs/
 
 Sitemap: https://www.fitnessbyksr.co.uk/sitemap.xml

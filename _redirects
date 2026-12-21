@@ -1,0 +1,13 @@
+# Old addresses from the previous website -> current pages (301 = permanent)
+/home                     /                    301
+/home/                    /                    301
+/faqs                     /faq                 301
+/faqs/                    /faq                 301
+/blog/why-you-should-train-with-a-personal-trainer-while-taking-mounjaro-or-ozempic-for-weight-loss  /blog-glp1  301
+/personal-trainer-for-weight-loss-uk-fitnessbyksr  /results  301
+/online                   /online-coaching     301
+/pricing                  /services#prices     301
+/prices                   /services#prices     301
+
+# Internal working files are not part of the public site
+/docs/*                   /404.html            404!
