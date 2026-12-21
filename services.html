@@ -36,10 +36,13 @@
       {"@type": "City", "name": "Stockport"}
     ],
     "serviceType": "Personal Training",
-    "offers": {
-      "@type": "Offer",
-      "description": "Free initial consultation - no exercise, no commitment"
-    }
+    "offers": [
+      {"@type": "Offer", "name": "Free consultation", "price": "0", "priceCurrency": "GBP"},
+      {"@type": "Offer", "name": "Pay as you go session", "price": "40", "priceCurrency": "GBP"},
+      {"@type": "Offer", "name": "Once a week, 4-week block", "price": "140", "priceCurrency": "GBP"},
+      {"@type": "Offer", "name": "Twice a week, 4-week block", "price": "260", "priceCurrency": "GBP"},
+      {"@type": "Offer", "name": "3 times a week, 4-week block", "price": "360", "priceCurrency": "GBP"}
+    ]
   }
   </script>
   <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -86,6 +89,9 @@
     <a class='btn btn-primary' href='/free-guide'>Free 5-Day Guide</a>
   </div>
 </nav>
+<div class="offer-banner" data-until="2027-01-31">
+  <div class="container"><strong>January intake: 8 spaces.</strong> Start in January and get a free personalised nutrition plan and shopping list. <a href="/contact">Claim a space</a></div>
+</div>
 
 <!-- ── PAGE HERO ── -->
 <section class="page-hero">
@@ -126,7 +132,7 @@
     <!-- In-person -->
     <div class="service-block" id="inperson">
       <div class="service-content">
-        <div class="service-badge">In-person · Denton, Manchester</div>
+        <div class="service-badge">In-person · Denton, Manchester · From £30/session</div>
         <h2>1-to-1 Personal Training in Denton, Manchester</h2>
         <p>At The PT Factory in Denton, a private gym with a completely different feel to the big commercial chains. No queue for the squat rack, no one staring, and no pressure. It is a genuinely safe space where you can focus on you.</p>
         <p>I take care of everything: the programme, the progression, the form checks, and the conversation. You just show up.</p>
@@ -157,6 +163,7 @@
           </div>
         </div>
         <a class='btn btn-primary' href='/contact' style='margin-top:0.5rem;'>Book your free consultation</a>
+        <a class='btn btn-outline' href='#prices' style='margin-top:0.5rem;'>See prices</a>
       </div>
       <div class="service-image">
         <img src="Static Photot of gym including row and box bag.webp" alt="The PT Factory gym in Denton, Manchester - rowing machine, boxing bag and weights" loading="lazy" width="1284" height="2282">
@@ -231,6 +238,65 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- ── PRICES ── -->
+<section class="section bg-grey" id="prices" aria-labelledby="prices-heading">
+  <div class="container">
+    <h2 id="prices-heading" class="text-center section-title">In-person prices</h2>
+    <p class="section-subtitle text-center" style="margin:0.5rem auto 3rem;">50-minute 1-to-1 sessions at The PT Factory, Denton. The more often you train, the less each session costs. Every option starts with a free consultation.</p>
+    <div class="plans-grid plans-grid-4">
+      <div class="plan-card">
+        <h3>Pay as you go</h3>
+        <p class="plan-for">Try it out, no commitment.</p>
+        <div class="plan-price">£40<span>/session</span></div>
+        <ul class="plan-list">
+          <li><span class="feature-check">✓</span><span>Book sessions when it suits you</span></li>
+          <li><span class="feature-check">✓</span><span>Full 50-minute 1-to-1 session</span></li>
+        </ul>
+        <a href="/contact" class="btn btn-outline">Book a free consultation</a>
+      </div>
+      <div class="plan-card">
+        <h3>Once a week</h3>
+        <p class="plan-for">A steady start that fits a busy week.</p>
+        <div class="plan-price">£35<span>/session</span><small>£140 every 4 weeks</small></div>
+        <ul class="plan-list">
+          <li><span class="feature-check">✓</span><span>4 sessions every 4 weeks</span></li>
+          <li><span class="feature-check">✓</span><span>Plan built around you</span></li>
+          <li><span class="feature-check">✓</span><span>Nutrition guidance</span></li>
+          <li><span class="feature-check">✓</span><span>WhatsApp check-ins between sessions</span></li>
+        </ul>
+        <a href="/contact" class="btn btn-outline">Book a free consultation</a>
+      </div>
+      <div class="plan-card plan-featured">
+        <div class="plan-badge">Best for results</div>
+        <h3>Twice a week</h3>
+        <p class="plan-for">The sweet spot for losing weight and getting stronger.</p>
+        <div class="plan-price">£32.50<span>/session</span><small>£260 every 4 weeks</small></div>
+        <ul class="plan-list">
+          <li><span class="feature-check">✓</span><span>8 sessions every 4 weeks</span></li>
+          <li><span class="feature-check">✓</span><span>Plan built around you</span></li>
+          <li><span class="feature-check">✓</span><span>Nutrition guidance</span></li>
+          <li><span class="feature-check">✓</span><span>WhatsApp check-ins between sessions</span></li>
+        </ul>
+        <a href="/contact" class="btn btn-primary">Book a free consultation</a>
+      </div>
+      <div class="plan-card">
+        <h3>3 times a week</h3>
+        <p class="plan-for">For faster progress and the best value.</p>
+        <div class="plan-price">£30<span>/session</span><small>£360 every 4 weeks</small></div>
+        <ul class="plan-list">
+          <li><span class="feature-check">✓</span><span>12 sessions every 4 weeks</span></li>
+          <li><span class="feature-check">✓</span><span>Plan built around you</span></li>
+          <li><span class="feature-check">✓</span><span>Nutrition guidance</span></li>
+          <li><span class="feature-check">✓</span><span>WhatsApp check-ins between sessions</span></li>
+        </ul>
+        <a href="/contact" class="btn btn-outline">Book a free consultation</a>
+      </div>
+    </div>
+    <p class="text-center plan-note">January intake: 8 spaces. Start a 4-week block in January and get a free personalised nutrition plan and shopping list.</p>
+    <p class="text-center" style="margin-top:0.75rem;">Not local? <a href="/online-coaching" style="font-weight:600;">Online coaching starts at £99/month</a>.</p>
   </div>
 </section>
 

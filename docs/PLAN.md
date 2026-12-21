@@ -11,7 +11,7 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 - Brand/positioning/reviews: `context/brand.md`, `context/brand-voice.md`. Research: `docs/research/`.
 
 ## Before publishing (deployment checklist)
-- [ ] Update context/brand.md: prices are now public (it still says "do NOT advertise").
+- [x] Update context/brand.md: prices are now public.
 - [ ] Set a publish folder so `context/`, `docs/`, `output/`, `.claude/` and raw photos are NOT public (context/brand.md holds internal pricing).
 - [ ] Confirm in Netlify which branch/folder is deployed, or deploy manually.
 - [ ] After going live: send a test enquiry through the contact form (Formspree) and check it reaches Gmail.
@@ -20,7 +20,7 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 1. [x] Competitor research (`docs/research/competitor-research-2026-12.md`)
 2. [x] Enquiries and speed: photos 19.4MB -> 2MB, WhatsApp/booking buttons visible immediately, CIMSPA, footer year (contact form already worked via Formspree; privacy policy already existed)
 3. [x] Online coaching page (/online-coaching): plans, application form (Formspree), reviews, FAQ + schema, January banner; menu link on every page. Assumed from old site: after 3 months it rolls monthly with 30 days notice - confirm with Kallum.
-4. [ ] January offer + urgency across the site
+4. [x] In-person prices on /services#prices (+ schema, FAQ answer, homepage card); January banner on all pages, auto-hides after 31 Jan 2027 (data-until)
 5. [ ] Location pages: U.P.-style structure, local proof, new towns (Audenshaw, Dukinfield, Stalybridge, Haughton Green, Gee Cross, Reddish)
 6. [ ] Technical SEO: redirects for old URLs, hide /coach, consistent URLs, review schema, sitemap
 7. [ ] Design polish

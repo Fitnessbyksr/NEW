@@ -294,3 +294,8 @@ document.querySelectorAll('[data-plan]').forEach(a => {
     if (sel) sel.value = a.dataset.plan;
   });
 });
+
+// ── Hide time-limited offer banners once the offer ends ──
+document.querySelectorAll('[data-until]').forEach(el => {
+  if (new Date() > new Date(el.dataset.until + 'T23:59:59')) el.remove();
+});
