@@ -25,7 +25,7 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 5. [x] Location pages: all 6 existing pages gained How it starts, real results (Zak/Jackie/Brian), prices, local FAQ + FAQPage schema. New pages: Audenshaw, Dukinfield, Stalybridge, Haughton Green, Reddish (footer, Manchester page, sitemap). Schema address now The PT Factory, Holland Street, Denton M34 3WF (check it matches the Google Business Profile). All 25 review quotes site-wide were reworded or invented on the live site; now verbatim excerpts from real Google reviews. Gee Cross skipped (part of Hyde).
 6. [x] Technical SEO: clean canonical URLs + sitemap; _redirects for old URLs (/faqs, /home, old GLP-1 blog, old weight-loss page); /docs blocked (404); /coach noindex (it only stores data in the visitor's own browser); _headers caching + security; robots.txt. Review stars skipped: Google ignores self-published reviews for local businesses.
 7. [x] Design polish: emoji -> one line-icon set (38), sentence-case labels, weights 400-700 only (lighter font load), buttons 10px radius, no hover lifts or coloured glows, neutral "Sound familiar" boxes, location tag "The PT Factory · Denton M34", hero main button = Book a free consultation, nav button = Free consultation (all pages), trust bar 2x2 on phones, square results carousel, footer town names, real image sizes in HTML. Suggested next: brighter hero photo with Kallum's face; logo redesign.
-8. [ ] Google Business Profile checklist for Kallum
+8. [x] Google Business Profile checklist: docs/google-business-profile-checklist.md (Kallum to work through)
 
 ## Decisions made (2026-12-21)
 **In-person PT prices (show on site, full prices):**
