@@ -13,8 +13,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # guide.fitnessbyksr.co.uk should open straight onto the guide page,
+      # so its copy gets a redirecting index.html. The main site on Netlify
+      # (fitnessbyksr.co.uk) keeps the real homepage in website/index.html.
+      - name: Build guide subdomain copy
+        run: |
+          rm -rf _guide && cp -r website _guide
+          cat > _guide/index.html <<'HTML'
+          <!DOCTYPE html>
+          <html><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=guide.html"><link rel="canonical" href="https://fitnessbyksr.co.uk/guide.html"><title>Redirecting…</title></head>
+          <body><a href="guide.html">Go to the guide</a></body></html>
+          HTML
       - name: Deploy website to gh-pages branch
         uses: JamesIves/github-pages-deploy-action@v4
         with:
-          folder: website
+          folder: _guide
           branch: gh-pages

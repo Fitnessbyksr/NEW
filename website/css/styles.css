@@ -912,3 +912,26 @@ p { color: var(--text-muted); line-height: 1.75; }
   .trust-divider { display: none; }
   .trust-strip-inner { justify-content: flex-start; overflow-x: auto; padding: 0 1rem; flex-wrap: nowrap; }
 }
+
+/* ── Images ── */
+img { max-width: 100%; height: auto; }
+.hero-image img, .about-image img, .service-image img { height: 100%; display: block; }
+
+/* ── Real results ── */
+.results-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.result-card { margin: 0; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); display: flex; flex-direction: column; }
+.result-card img { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; }
+.result-card figcaption { padding: 1rem 1.25rem 1.25rem; font-size: 0.95rem; line-height: 1.5; }
+.result-card figcaption strong { color: var(--blue); }
+@media (max-width: 860px) { .results-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; } }
+
+/* ── Form status ── */
+.form-status { margin-top: 0.75rem; font-weight: 600; }
+.form-status.ok { color: #1e7e34; }
+.form-status.err { color: #c0392b; }
+.visually-hidden { position: absolute !important; left: -9999px; }
+
+/* ── WhatsApp button ── */
+.whatsapp-float { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 999; display: flex; align-items: center; gap: 0.5rem; background: #25D366; color: #fff; padding: 0.75rem 1.1rem; border-radius: 999px; box-shadow: 0 6px 20px rgba(0,0,0,0.2); font-weight: 700; text-decoration: none; }
+.whatsapp-float:hover { background: #1ebe5a; color: #fff; }
+@media (max-width: 600px) { .whatsapp-float span { display: none; } .whatsapp-float { padding: 0.9rem; } }

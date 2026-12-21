@@ -75,18 +75,49 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 });
 
-// ── Contact form submission (demo) ──
+// ── Contact form submission ──
+// Sends enquiries to Kallum's inbox via FormSubmit (formsubmit.co).
 (function () {
+  const FORM_EMAIL = 'ksrfitnessmanc@gmail.com';
   const form = document.getElementById('contact-form');
   if (!form) return;
-  form.addEventListener('submit', e => {
+  const status = form.querySelector('.form-status');
+  const btn = form.querySelector('[type="submit"]');
+  const label = btn.textContent;
+  const thanks = "Thanks - your message is in. Kallum will be in touch within 24 hours.";
+  if (new URLSearchParams(location.search).get('sent') === '1' && status) {
+    status.textContent = thanks;
+    status.className = 'form-status ok';
+  }
+  form.addEventListener('submit', async e => {
+    if (!window.fetch) return; // old browsers: normal form post
     e.preventDefault();
-    const btn = form.querySelector('[type="submit"]');
-    btn.textContent = 'Sent! Kallum will be in touch.';
+    if (!form.reportValidity()) return;
     btn.disabled = true;
-    btn.style.background = '#28a745';
+    btn.textContent = 'Sending...';
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/' + FORM_EMAIL, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form)
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || data.success === 'false' || data.success === false) throw new Error(data.message || 'Send failed');
+      form.reset();
+      btn.textContent = 'Sent!';
+      status.textContent = thanks;
+      status.className = 'form-status ok';
+    } catch (err) {
+      btn.disabled = false;
+      btn.textContent = label;
+      status.innerHTML = "Sorry, that didn't send. Please WhatsApp <a href=\"https://wa.me/447399700350\">07399 700350</a> or email <a href=\"mailto:" + FORM_EMAIL + "\">" + FORM_EMAIL + "</a> instead.";
+      status.className = 'form-status err';
+    }
   });
 })();
+
+// ── Footer year ──
+document.querySelectorAll('.js-year').forEach(el => { el.textContent = new Date().getFullYear(); });
 
 // ── Intersection Observer for fade-in ──
 (function () {
