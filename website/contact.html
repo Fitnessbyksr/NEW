@@ -99,7 +99,12 @@
       <div class="contact-form-wrap">
         <h3>Send me a message</h3>
         <p>I'll get back to you within 24 hours — usually sooner.</p>
-        <form id="contact-form" novalidate>
+        <form id="contact-form" action="https://formsubmit.co/kallum@fitnessbyksr.com" method="POST">
+          <!-- Enquiries are emailed to Kallum via FormSubmit. To change the address, edit the action above and FORM_EMAIL in js/main.js -->
+          <input type="hidden" name="_subject" value="New website enquiry — FitnessbyKSR">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://fitnessbyksr.com/contact.html?sent=1">
+          <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="form-row">
             <div class="form-group">
               <label for="cf-first">First name *</label>
@@ -129,7 +134,8 @@
             <textarea id="cf-message" name="message" placeholder="E.g. I've not exercised in a few years and I'm not sure where to start. I've got some bad experiences with gyms before and I'm a bit nervous..." required></textarea>
           </div>
           <button type="submit" class="btn btn-primary form-submit btn-lg">Send message</button>
-          <p class="form-disclaimer" style="margin-top:0.75rem;">Your details won't be shared or used for anything other than getting back to you.</p>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-disclaimer" style="margin-top:0.75rem;">Your details won't be shared or used for anything other than getting back to you. See the <a href="privacy.html">privacy policy</a>.</p>
         </form>
       </div>
     </div>
@@ -186,8 +192,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2025 FitnessbyKSR. All rights reserved.</span>
-      <span><a href="#">Privacy Policy</a> · <a href="#">Terms</a></span>
+      <span>© <span class="js-year">2026</span> FitnessbyKSR. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy Policy</a></span>
     </div>
   </div>
 </footer>

@@ -912,3 +912,19 @@ p { color: var(--text-muted); line-height: 1.75; }
   .trust-divider { display: none; }
   .trust-strip-inner { justify-content: flex-start; overflow-x: auto; padding: 0 1rem; flex-wrap: nowrap; }
 }
+
+/* ── Real results ── */
+img { max-width: 100%; height: auto; }
+.hero-image img, .about-image img, .service-image img { height: 100%; display: block; }
+.results-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.result-card { margin: 0; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); display: flex; flex-direction: column; }
+.result-card img { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; }
+.result-card figcaption { padding: 1rem 1.25rem 1.25rem; font-size: 0.95rem; line-height: 1.5; }
+.result-card figcaption strong { color: var(--blue); }
+@media (max-width: 860px) { .results-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; } }
+
+/* ── Form status ── */
+.form-status { margin-top: 0.75rem; font-weight: 600; }
+.form-status.ok { color: #1e7e34; }
+.form-status.err { color: #c0392b; }
+.visually-hidden { position: absolute !important; left: -9999px; }
