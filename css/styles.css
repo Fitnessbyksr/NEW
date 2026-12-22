@@ -1429,3 +1429,5 @@ svg.i { display: block; flex-shrink: 0; }
 .results-stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.5rem; text-align:center; max-width:900px; margin:0 auto; }
 .results-stats .stat-number { font-size:2.2rem; }
 @media (max-width:640px){ .results-stats { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+.related-links { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border); font-size: 0.95rem; }
+.related-links a { font-weight: 600; color: var(--blue); }
