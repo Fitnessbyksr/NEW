@@ -33,3 +33,13 @@ Full wording and steps: `docs/email-sequence-free-guide.md`
 ## Other
 - [ ] Fix the security warning on guide.fitnessbyksr.co.uk (GitHub, then Settings, then Pages: remove and re-add the custom domain, then tick Enforce HTTPS)
 - [ ] Logo refresh, when you're ready
+
+## Growth plan (from 22 December 2026, full detail in docs/growth-plan-2027.html)
+- [ ] Ask The PT Factory to add a link to fitnessbyksr.co.uk on theptfactory.co.uk/kallum
+- [ ] Bing Webmaster Tools: import from Google Search Console
+- [ ] Bing Places: import from Google Business Profile
+- [ ] Apple Business Connect: claim the listing (same name, address, phone)
+- [ ] 2-4 new Google reviews every month; reply to every review
+- [ ] Directory listings with identical details: Fresha, Bark (free profile), Yell, Yelp, FreeIndex, Thomson Local; check Facebook and Instagram details
+- [ ] Google Business Profile: one post and 1-2 photos a week
+- [ ] Send Claude: opening hours, athletes page details, other client groups, local news yes/no
