@@ -288,7 +288,7 @@ Here's what I tell everyone who says it:
 
 My job is to meet you where you are right now. Not where you think you should be. Right now, as you are today.
 
-Nobody feels ready. The people who make the biggest changes start anyway, because ready doesn't come first. Showing up comes first.
+Nobody feels ready. Three of my clients have each lost over 30kg, and they didn't wait until they felt ready either. Ready doesn't come first. Showing up comes first.
 
 The free consultation isn't a fitness test. It's a conversation, and you don't need to be in shape for a conversation.
 
