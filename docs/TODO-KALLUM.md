@@ -1,0 +1,34 @@
+# Kallum's to-do list (for when the website work is finished)
+
+Tick these off as you go. Ask Claude for help with any of them.
+
+## Before publishing
+- [ ] Read the 3 new blog posts and tell Claude anything that doesn't sound like you:
+  - How much does a personal trainer cost in Manchester?
+  - What happens in your first personal training session
+  - Does online personal training actually work?
+- [ ] Confirm the over-50s page line: "I teach chair-based classes for older adults". Is it right?
+- [ ] Tell Claude "publish" (one Netlify deploy, then Claude checks the live site)
+
+## Straight after publishing
+- [ ] Google Search Console: open the "unparsable structured data" email, click **Validate fix**
+- [ ] Google Search Console: resubmit `sitemap.xml`
+- [ ] Google Analytics: mark enquiries as key events (steps in `docs/analytics-setup.md`)
+- [ ] Send a test enquiry from the contact page and check it reaches your Gmail
+
+## Free guide emails in MailerLite (about 20 minutes)
+Full wording and steps: `docs/email-sequence-free-guide.md`
+- [ ] Open Automations, then the free guide automation
+- [ ] Replace the wording of each email with the updated version (do Emails 2, 5, 6, 8 and 9 first)
+- [ ] If there are only 5 emails, add Emails 7, 8 and 9, each 2 days apart
+- [ ] Check the reply-to address is your Gmail
+- [ ] Add the exit condition so people who book stop getting nudges
+- [ ] On 1 February 2027: delete the January P.P.S. from Email 6
+
+## Google Business Profile
+- [ ] Work through `docs/google-business-profile-checklist.md` (January offer post first)
+- [ ] Check the postcode on your profile matches the website: M34 3WF
+
+## Other
+- [ ] Fix the security warning on guide.fitnessbyksr.co.uk (GitHub, then Settings, then Pages: remove and re-add the custom domain, then tick Enforce HTTPS)
+- [ ] Logo refresh, when you're ready
