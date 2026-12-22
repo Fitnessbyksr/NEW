@@ -59,3 +59,5 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 - Fixed Search Console "Duplicate unique property": homepage address had postalCode twice.
 - Over 50s page (2026-12-22): personal-trainer-over-50-manchester (Service + FAQ schema), real reviews from Jacqueline, Brian, Nikki & Roy; linked from every footer, homepage, services and the over-50 blog post; in sitemap and llms.txt. Also fixed: .services-grid had no CSS, so cards on all town pages stacked in one column; paragraph spacing; Denton FAQ wording.
 - To confirm with Kallum: he teaches chair-based classes for older adults (page says so, based on the group photo).
+- Gym anxiety page (2026-12-22): personal-trainer-gym-anxiety-manchester, Kallum's story (from About page), reviews from Hannah, Chris, Maria, Zak (verbatim). Linked from every footer, homepage and the gym anxiety blog post; sitemap and llms.txt.
+- Accuracy fixes: Chris Blenkinsop quote in gym anxiety blog made verbatim; removed an invented "drove home" detail from the first-session post. Removed test screenshots accidentally committed.
