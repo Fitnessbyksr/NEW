@@ -244,7 +244,7 @@ function initStickyCTA() {
   const wrap = document.createElement('div');
   wrap.className = 'sticky-cta-btn';
   wrap.innerHTML = document.getElementById('apply')
-    ? '<a href="#apply">Apply for January</a>'
+    ? '<a href="#apply">' + (new Date() > new Date('2027-01-31T23:59:59') ? 'Apply now' : 'Apply for January') + '</a>'
     : '<a href="contact.html">Book free consultation</a>';
   document.body.appendChild(wrap);
 
@@ -331,7 +331,9 @@ document.querySelectorAll('[data-plan]').forEach(a => {
 
 // ── Hide time-limited offer banners once the offer ends ──
 document.querySelectorAll('[data-until]').forEach(el => {
-  if (new Date() > new Date(el.dataset.until + 'T23:59:59')) el.remove();
+  if (new Date() > new Date(el.dataset.until + 'T23:59:59')) {
+    if (el.dataset.after) el.textContent = el.dataset.after; else el.remove();
+  }
 });
 
 

@@ -3,11 +3,11 @@
 Tick these off as you go. Ask Claude for help with any of them.
 
 ## Before publishing
-- [ ] Read the 3 new blog posts and tell Claude anything that doesn't sound like you:
+- [x] Read the 3 new blog posts and tell Claude anything that doesn't sound like you:
   - How much does a personal trainer cost in Manchester?
   - What happens in your first personal training session
   - Does online personal training actually work?
-- [ ] Confirm the over-50s page line: "I teach chair-based classes for older adults". Is it right?
+- [x] Confirm the over-50s page line: "I teach chair-based classes for older adults". Is it right?
 - [ ] Tell Claude "publish" (one Netlify deploy, then Claude checks the live site)
 
 ## Straight after publishing
@@ -26,7 +26,7 @@ Full wording and steps: `docs/email-sequence-free-guide.md`
 - [ ] On 1 February 2027: delete the January P.P.S. from Email 6
 
 ## Google Business Profile
-- [ ] Work through `docs/google-business-profile-checklist.md` (January offer post first)
+- [x] Work through `docs/google-business-profile-checklist.md` (January offer post first)
 - [ ] Check the postcode on your profile matches the website: M34 3WF
 
 ## Other

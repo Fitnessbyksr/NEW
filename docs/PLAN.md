@@ -70,3 +70,4 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 - Business details + About (2026-12-22): homepage LocalBusiness schema now has image, logo, Facebook, founder and offers (£40 PT, £99 online). About page: fixed "first-week quitter" vs "quit after 3 weeks" contradiction, removed "turned back at the door every time", softened "every week" claim, Nikki & Roy name.
 
 - Online prices changed (2026-12-22, Kallum's decision after price test): Essentials £99, Coaching £129 (was £149), Hybrid £199 (was £229 = £129 + 2 sessions at £35). 'Most popular' badge changed to 'Recommended' (no data yet).
+- Pre-publish (2026-12-22): Kallum approved the 3 blog posts and confirmed he teaches chair-based classes. All remaining January offer wording (online coaching button/notes/og description, services note, sticky button) now switches off automatically after 31 Jan 2027 - tested with a simulated 1 Feb date. No February deploy needed.
