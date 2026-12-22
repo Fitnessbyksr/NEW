@@ -13,8 +13,8 @@ Tick these off as you go. Ask Claude for help with any of them.
 ## Straight after publishing
 - [x] Google Search Console: open the "unparsable structured data" email, click **Validate fix**
 - [x] Google Search Console: resubmit `sitemap.xml`
-- [ ] Google Analytics: mark enquiries as key events (steps in `docs/analytics-setup.md`)
-- [ ] Send a test enquiry from the contact page and check it reaches your Gmail
+- [ ] Google Analytics (from 24 December): Admin > Data display > Events > Recent events, click the star next to `generate_lead`, `whatsapp_click` and `phone_click` (test events sent 22 December)
+- [x] Send a test enquiry from the contact page and check it reaches your Gmail
 
 ## Free guide emails in MailerLite (about 20 minutes)
 Full wording and steps: `docs/email-sequence-free-guide.md`
