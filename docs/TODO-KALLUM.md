@@ -11,8 +11,8 @@ Tick these off as you go. Ask Claude for help with any of them.
 - [x] Tell Claude "publish" (published 22 December 2026) (one Netlify deploy, then Claude checks the live site)
 
 ## Straight after publishing
-- [ ] Google Search Console: open the "unparsable structured data" email, click **Validate fix**
-- [ ] Google Search Console: resubmit `sitemap.xml`
+- [x] Google Search Console: open the "unparsable structured data" email, click **Validate fix**
+- [x] Google Search Console: resubmit `sitemap.xml`
 - [ ] Google Analytics: mark enquiries as key events (steps in `docs/analytics-setup.md`)
 - [ ] Send a test enquiry from the contact page and check it reaches your Gmail
 
