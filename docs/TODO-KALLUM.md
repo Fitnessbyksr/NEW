@@ -22,12 +22,13 @@ Full wording and steps: `docs/email-sequence-free-guide.md`
 - [x] Replace the wording of each email with the updated version (do Emails 2, 5, 6, 8 and 9 first)
 - [x] If there are only 5 emails, add Emails 7, 8 and 9, each 2 days apart
 - [x] Check the reply-to address is your Gmail
-- [ ] Add the exit condition so people who book stop getting nudges
+- [x] Sender name changed to "Kallum at FitnessbyKSR"; delays before Emails 7-9 changed to 2 days
+- [ ] Add the exit condition so people who book stop getting nudges (Kallum couldn't do this one: Claude to walk through it another time)
 - [ ] On 1 February 2027: delete the January P.P.S. from Email 6
 
 ## Google Business Profile
 - [x] Work through `docs/google-business-profile-checklist.md` (January offer post first)
-- [ ] Check the postcode on your profile matches the website: M34 3WF
+- [x] Check the postcode on your profile matches the website: M34 3WF
 
 ## Other
 - [ ] Fix the security warning on guide.fitnessbyksr.co.uk (GitHub, then Settings, then Pages: remove and re-add the custom domain, then tick Enforce HTTPS)
