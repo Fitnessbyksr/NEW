@@ -42,8 +42,8 @@ Add each one as a service, with its price. They're exactly the same as your webs
 - [ ] Personal training, twice a week: £32.50 per session (£260 every 4 weeks)
 - [ ] Personal training, three times a week: £30 per session (£360 every 4 weeks)
 - [ ] Online coaching, Essentials: £99 a month
-- [ ] Online coaching, Coaching: £149 a month
-- [ ] Online coaching, Hybrid: £229 a month
+- [ ] Online coaching, Coaching: £129 a month
+- [ ] Online coaching, Hybrid: £199 a month
 - [ ] Free consultation: £0
 
 Ready-to-paste descriptions for every service: `docs/google-business-profile-services.md`

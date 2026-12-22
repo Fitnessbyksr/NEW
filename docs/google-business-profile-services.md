@@ -43,13 +43,13 @@ For self-starters who want a proper plan. Your personalised plan in the Traineri
 _(218 characters)_
 
 ### Online coaching - Coaching
-**Price:** £149 per month
+**Price:** £129 per month
 
 Real support to make it stick, wherever you are in the UK. Everything in Essentials, plus weekly check-ins with me, nutrition guidance built around your life and WhatsApp access to me. 3-month minimum.
 _(201 characters)_
 
 ### Online coaching - Hybrid
-**Price:** £229 per month
+**Price:** £199 per month
 
 The best of both for people near Denton. Everything in the Coaching plan, plus 2 in-person one-to-one sessions a month at The PT Factory, perfect for getting your form right face to face. 3-month minimum.
 _(204 characters)_
