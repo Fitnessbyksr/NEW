@@ -292,7 +292,7 @@ function initWhatsApp() {
   banner.setAttribute('aria-label', 'Cookie consent');
   banner.innerHTML =
     '<p>Can I use analytics cookies to see which pages help people? Nothing is set unless you accept. ' +
-    '<a href="privacy-policy.html">Privacy Policy</a>.</p>' +
+    '<a href="/privacy-policy">Privacy Policy</a>.</p>' +
     '<div class="cookie-banner-btns">' +
     '<button class="cookie-btn-accept">Accept</button>' +
     '<button class="cookie-btn-decline">Decline</button>' +

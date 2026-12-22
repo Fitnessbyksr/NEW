@@ -3,7 +3,6 @@
    ============================================================ */
 
 /* ── Google Fonts ── */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 /* ── Custom Properties ── */
 :root {
@@ -1087,7 +1086,7 @@ p { color: var(--text-muted); line-height: 1.75; }
 }
 .cookie-banner.visible { transform: translateY(0); }
 .cookie-banner p { font-size: 0.875rem; color: rgba(255,255,255,0.8); margin: 0; flex: 1; min-width: 220px; }
-.cookie-banner a { color: var(--blue); text-decoration: underline; }
+.cookie-banner a { color: #fff; text-decoration: underline; }
 .cookie-banner-btns { display: flex; gap: 0.5rem; flex-shrink: 0; }
 .cookie-btn-accept {
   background: var(--blue);
@@ -1419,3 +1418,11 @@ svg.i { display: block; flex-shrink: 0; }
 @media (max-width: 960px) { .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .services-grid { grid-template-columns: 1fr; } }
 .section .container > p + p, .story-inner p + p { margin-top: 1rem; }
+
+/* Bigger tap area for review carousel dots (dot stays 10px) */
+.carousel-dots { gap: 0.25rem; }
+.carousel-dot { width: 24px; height: 24px; border: 0; background: transparent; position: relative; }
+.carousel-dot::before { content: ''; position: absolute; inset: 7px; border-radius: 50%; border: 2px solid var(--blue); transition: background var(--transition); }
+.carousel-dot.active { background: transparent; }
+.carousel-dot.active::before { background: var(--blue); }
+.footer .footer-heading { color: var(--white); font-size: 0.95rem; font-weight: 600; margin-bottom: 1rem; line-height: 1.4; }
