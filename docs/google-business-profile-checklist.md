@@ -46,7 +46,7 @@ Add each one as a service, with its price. They're exactly the same as your webs
 - [ ] Online coaching, Hybrid: £229 a month
 - [ ] Free consultation: £0
 
-Short description for each: one line on who it's for, like "A steady start that fits a busy week."
+Ready-to-paste descriptions for every service: `docs/google-business-profile-services.md`
 
 ## 4. Photos (start with 10, then add 1 or 2 a week)
 
