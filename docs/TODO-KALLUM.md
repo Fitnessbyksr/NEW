@@ -8,7 +8,7 @@ Tick these off as you go. Ask Claude for help with any of them.
   - What happens in your first personal training session
   - Does online personal training actually work?
 - [x] Confirm the over-50s page line: "I teach chair-based classes for older adults". Is it right?
-- [ ] Tell Claude "publish" (one Netlify deploy, then Claude checks the live site)
+- [x] Tell Claude "publish" (published 22 December 2026) (one Netlify deploy, then Claude checks the live site)
 
 ## Straight after publishing
 - [ ] Google Search Console: open the "unparsable structured data" email, click **Validate fix**
