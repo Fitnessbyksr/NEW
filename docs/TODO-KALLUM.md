@@ -18,9 +18,9 @@ Tick these off as you go. Ask Claude for help with any of them.
 
 ## Free guide emails in MailerLite (about 20 minutes)
 Full wording and steps: `docs/email-sequence-free-guide.md`
-- [ ] Open Automations, then the free guide automation
-- [ ] Replace the wording of each email with the updated version (do Emails 2, 5, 6, 8 and 9 first)
-- [ ] If there are only 5 emails, add Emails 7, 8 and 9, each 2 days apart
+- [x] Open Automations, then the free guide automation
+- [x] Replace the wording of each email with the updated version (do Emails 2, 5, 6, 8 and 9 first)
+- [x] If there are only 5 emails, add Emails 7, 8 and 9, each 2 days apart
 - [ ] Check the reply-to address is your Gmail
 - [ ] Add the exit condition so people who book stop getting nudges
 - [ ] On 1 February 2027: delete the January P.P.S. from Email 6
