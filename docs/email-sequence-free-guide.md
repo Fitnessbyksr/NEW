@@ -7,12 +7,12 @@ Every claim has been checked against your real story, reviews and prices. Hyphen
 
 | # | When | Subject | Job |
 |---|------|---------|-----|
-| 1 | Straight away | You're in - here's what's coming | Welcome, set expectations |
+| 1 | Straight away | You're in. Here's what's coming | Welcome, set expectations |
 | 2 | Day 1 | The real reason you keep stopping | Your story |
 | 3 | Day 2 | Why fitness advice is written for the wrong people | It's not their fault |
 | 4 | Day 3 | What I'd do if I was starting from scratch tomorrow | 3 practical steps |
 | 5 | Day 4 | The client who couldn't get off the floor | Proof story |
-| 6 | Day 5 | Right - here's your next step (no pressure) | Invite to free consultation or online coaching |
+| 6 | Day 5 | Your next step (no pressure) | Invite to free consultation or online coaching |
 | 7 | Day 7 | How's it going? (honest question) | Check-in, invite a reply |
 | 8 | Day 9 | "I'm not ready yet" | Handle the main worry |
 | 9 | Day 11 | Last one from me (for now) | Final friendly nudge |
@@ -28,14 +28,14 @@ In MailerLite, `{$name}` is the first-name field. Set a fallback of "there" so i
 
 ---
 
-## EMAIL 1 - straight away
+## EMAIL 1 (straight away)
 
-**Subject:** You're in - here's what's coming
+**Subject:** You're in. Here's what's coming
 **Preview text:** Day 1 lands tomorrow morning. Here's what to expect.
 
 Hi {$name},
 
-Cheers for signing up - genuinely buzzing you're here.
+Cheers for signing up. Genuinely buzzing you're here.
 
 Over the next 5 days you'll get one short email each morning. No waffle, no 47-step plans, and no selling to you every two lines.
 
@@ -58,7 +58,7 @@ Kallum
 
 ---
 
-## EMAIL 2 - Day 1
+## EMAIL 2 (Day 1)
 
 **Subject:** The real reason you keep stopping
 **Preview text:** It took me an embarrassingly long time to work this out.
@@ -67,7 +67,7 @@ Hi {$name},
 
 Can I tell you something a bit personal?
 
-I spent five years in the police - two as a PCSO, then three as an officer. By the time I left at the end of 2022, I was in a bad place.
+I spent five years in the police: two as a PCSO, then three as an officer. By the time I left at the end of 2022, I was in a bad place.
 
 Nothing dramatic. Just ground down. My mental health had taken a knock, my weight was creeping up, and I'd stopped looking after myself while telling myself I'd sort it out soon.
 
@@ -85,7 +85,7 @@ Here's what I've learned since, as a PT who's now helped over 100 people:
 
 **Most gyms are built for people who already like the gym.**
 
-The layout, the equipment, the atmosphere - it's designed by people who've trained for years, for people who've trained for years. If you're new, anxious or not sure where to start, you're an afterthought.
+The layout, the equipment and the atmosphere are all designed by people who've trained for years, for people who've trained for years. If you're new, anxious or not sure where to start, you're an afterthought.
 
 That's not your fault. That's a design flaw.
 
@@ -100,7 +100,7 @@ Kallum
 
 ---
 
-## EMAIL 3 - Day 2
+## EMAIL 3 (Day 2)
 
 **Subject:** Why fitness advice is written for the wrong people
 **Preview text:** If advice never seems to apply to you, you're right.
@@ -125,7 +125,7 @@ Here's what I tell every new client:
 
 That's it. Making exercise something you do, not something you're going to do.
 
-Once someone finds a way to enjoy moving - or at least stop dreading it - the results follow. The weight, the fitness and the confidence come after.
+Once someone finds a way to enjoy moving, or at least stops dreading it, the results follow. The weight, the fitness and the confidence come after.
 
 But you can't get there following advice written for someone else.
 
@@ -138,7 +138,7 @@ P.S. If any of this is landing, hit reply and tell me where you're at. Even a co
 
 ---
 
-## EMAIL 4 - Day 3
+## EMAIL 4 (Day 3)
 
 **Subject:** What I'd do if I was starting from scratch tomorrow
 **Preview text:** What I'd tell a mate who asked me where to start.
@@ -147,7 +147,7 @@ Hi {$name},
 
 Practical stuff today.
 
-If I was starting from scratch tomorrow - no fitness, feeling a bit rough about myself, not sure where to begin - here's honestly what I'd do.
+Say I was starting from scratch tomorrow. No fitness, feeling a bit rough about myself, not sure where to begin. Here's honestly what I'd do.
 
 **1. I wouldn't try to change everything at once.**
 
@@ -176,7 +176,7 @@ Kallum
 
 ---
 
-## EMAIL 5 - Day 4
+## EMAIL 5 (Day 4)
 
 **Subject:** The client who couldn't get off the floor
 **Preview text:** He thought he'd left it too late. He hadn't.
@@ -185,7 +185,7 @@ Hi {$name},
 
 I want to tell you about one of my clients.
 
-When he first came to me, he'd been struggling with his health for a while - the kind of thing that creeps up over years. By the time we met, he couldn't get himself up off the floor. That basic thing was beyond him.
+When he first came to me, he'd been struggling with his health for a while. It was the kind of thing that creeps up over years. By the time we met, he couldn't get himself up off the floor. That basic thing was beyond him.
 
 He was embarrassed. He felt like he'd let himself go too far, and maybe it was too late.
 
@@ -208,9 +208,9 @@ Kallum
 
 ---
 
-## EMAIL 6 - Day 5
+## EMAIL 6 (Day 5)
 
-**Subject:** Right - here's your next step (no pressure)
+**Subject:** Your next step (no pressure)
 **Preview text:** Whatever you take from this week, I hope it's this.
 
 Hi {$name},
@@ -247,7 +247,7 @@ P.P.S. I'm taking on 8 new clients in January. Start in January and you'll get a
 
 ---
 
-## EMAIL 7 - Day 7
+## EMAIL 7 (Day 7)
 
 **Subject:** How's it going? (honest question)
 **Preview text:** No agenda. Just wanted to see how you're getting on.
@@ -269,7 +269,7 @@ Kallum
 
 ---
 
-## EMAIL 8 - Day 9
+## EMAIL 8 (Day 9)
 
 **Subject:** "I'm not ready yet"
 **Preview text:** I hear this one more than anything else.
@@ -294,11 +294,14 @@ The free consultation isn't a fitness test. It's a conversation, and you don't n
 
 Here's what three of my clients said on Google:
 
-"He's extremely relaxed and I actually enjoy it, which I didn't think I would as I've never been to a gym before." - Brian Riding
+"He's extremely relaxed and I actually enjoy it, which I didn't think I would as I've never been to a gym before."
+Brian Riding
 
-"If you're unsure about PT and/or nervous about going to the gym, sign up with Kallum!" - Zak James
+"If you're unsure about PT and/or nervous about going to the gym, sign up with Kallum!"
+Zak James
 
-"Like myself not gym give me anxiety but I push myself and for that 1 hour out of my comfort zone, Kallum makes you feel comfortable" - Chris Blenkinsop
+"Like myself not gym give me anxiety but I push myself and for that 1 hour out of my comfort zone, Kallum makes you feel comfortable"
+Chris Blenkinsop
 
 If "not ready yet" is where you are, I'd love to talk to you. That's where most of my clients started.
 
@@ -310,7 +313,7 @@ Kallum
 
 ---
 
-## EMAIL 9 - Day 11
+## EMAIL 9 (Day 11)
 
 **Subject:** Last one from me (for now)
 **Preview text:** After this I'll stop nudging. Just one more thing first.
@@ -338,7 +341,7 @@ P.S. You'll still hear from me now and then, only when I've got something worth 
 
 ## Setting it up in MailerLite (about 30 minutes)
 
-1. **Automations, then Create automation, then Start from scratch.** Name it "Free guide - 5 days".
+1. **Automations, then Create automation, then Start from scratch.** Name it "Free guide 5 days".
 2. **Trigger:** "When subscriber joins a group". Pick the group your free guide form adds people to.
    (Check: Forms, then open your free guide form, then see which group it saves to.)
 3. Add **Email 1** straight after the trigger.
