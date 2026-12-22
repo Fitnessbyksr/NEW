@@ -46,3 +46,11 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 **January offer:** "January intake - 8 spaces." Anyone starting a 4-week block or an online plan in January gets a free personalised nutrition plan and shopping list.
 
 **Page structure:** Kallum wants the Ultimate Performance Manchester page structure (who it's for -> what you get -> local results -> how it works -> reviews -> FAQ -> offer) with his own personality and twist. Follow their structure, not their wording or design.
+
+## 2026-12-22 – Extra improvements (not yet published)
+- Logo refresh paused: Kallum isn't happy with the concepts yet (files in scratchpad, not on site).
+- 3 new blog posts for January searches: blog-personal-trainer-cost-manchester, blog-first-pt-session, blog-online-coaching-worth-it (FAQ schema on two). Added to blog index, sitemap, and linked from services, contact and online-coaching.
+- Blog fixes: duplicate "min read" labels and duplicate "More from the blog" sections removed; read times now match real length.
+- llms.txt added (summary for AI search tools).
+- Speed: images below the first one on each page lazy-load; menu/footer logo now a 6KB file instead of 23KB at 1131px.
+- Still to do by Kallum: Google Business Profile checklist; guide.fitnessbyksr.co.uk certificate (GitHub Pages steps); send new photos.
