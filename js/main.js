@@ -1,3 +1,19 @@
+// ── Enquiry tracking (Google Analytics) ──
+// Sends a named event to GA4. Never blocks the page if Analytics is missing or blocked.
+function trackEvent(name, params, done) {
+  let called = false;
+  const finish = () => { if (!called) { called = true; if (done) done(); } };
+  try {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', name, Object.assign({ page_path: location.pathname, transport_type: 'beacon', event_callback: finish }, params || {}));
+      if (done) setTimeout(finish, 700); // don't wait forever
+      else finish();
+      return;
+    }
+  } catch (e) { /* ignore */ }
+  finish();
+}
+
 /* ============================================================
    FitnessbyKSR — main.js
    ============================================================ */
@@ -86,6 +102,15 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 (function () {
   const form = document.getElementById('contact-form');
   if (!form) return;
+  const isCoaching = !!form.querySelector('[name="plan"]');
+  const leadParams = () => {
+    const plan = form.querySelector('[name="plan"]');
+    const interest = form.querySelector('[name="interest"]');
+    return {
+      form_type: isCoaching ? 'online_coaching_application' : 'contact_form',
+      lead_interest: (plan && plan.value) || (interest && interest.value) || 'not_set'
+    };
+  };
   form.addEventListener('submit', async e => {
     e.preventDefault();
     if (!form.checkValidity()) { form.reportValidity(); return; }
@@ -99,13 +124,13 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
         body: new FormData(form)
       });
       if (res.ok) {
-        window.location.href = 'thank-you.html';
+        trackEvent('generate_lead', leadParams(), () => { window.location.href = 'thank-you.html'; });
         return;
       }
     } catch (err) { /* fall through to a normal form post */ }
     // Formspree's spam check (reCAPTCHA) blocks background sending, so post
     // the form the normal way: Formspree shows its check, then sends the email.
-    form.submit();
+    trackEvent('generate_lead', leadParams(), () => form.submit());
   });
 })();
 
@@ -125,6 +150,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
         });
         const data = await res.json();
         if (data.success) {
+          trackEvent('sign_up', { method: 'free_5_day_guide' });
           btn.textContent = '✓ Day 1 is on its way — check your inbox!';
           btn.style.background = '#28a745';
           form.reset();
@@ -265,7 +291,7 @@ function initWhatsApp() {
   banner.setAttribute('role', 'region');
   banner.setAttribute('aria-label', 'Cookie consent');
   banner.innerHTML =
-    '<p>This site uses cookies to improve your experience. ' +
+    '<p>Can I use analytics cookies to see which pages help people? Nothing is set unless you accept. ' +
     '<a href="privacy-policy.html">Privacy Policy</a>.</p>' +
     '<div class="cookie-banner-btns">' +
     '<button class="cookie-btn-accept">Accept</button>' +
@@ -280,6 +306,9 @@ function initWhatsApp() {
 
   function dismiss(accepted) {
     localStorage.setItem('cookieConsent', accepted ? 'accepted' : 'declined');
+    if (typeof window.gtag === 'function') {
+      window.gtag('consent', 'update', { analytics_storage: accepted ? 'granted' : 'denied' });
+    }
     banner.classList.remove('visible');
     document.body.classList.remove('cookie-open');
     setTimeout(() => banner.remove(), 350);
@@ -304,3 +333,31 @@ document.querySelectorAll('[data-plan]').forEach(a => {
 document.querySelectorAll('[data-until]').forEach(el => {
   if (new Date() > new Date(el.dataset.until + 'T23:59:59')) el.remove();
 });
+
+
+// ── Track WhatsApp, phone and email taps ──
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  const href = a.getAttribute('href') || '';
+  let name = null;
+  if (/wa\.me|whatsapp\.com/.test(href)) name = 'whatsapp_click';
+  else if (href.startsWith('tel:')) name = 'phone_click';
+  else if (href.startsWith('mailto:')) name = 'email_click';
+  if (!name) return;
+  const where = a.classList.contains('whatsapp-fab') ? 'floating_button'
+    : a.closest('footer') ? 'footer'
+    : a.closest('.contact-details, .contact-info, .contact-item') ? 'contact_page'
+    : 'page_content';
+  trackEvent(name, { link_location: where });
+}, true);
+
+// ── Track "Book a free consultation" button clicks ──
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a.btn[href]');
+  if (!a) return;
+  const href = a.getAttribute('href');
+  if (href === '/contact' || href === 'contact.html' || href === '/contact.html') {
+    trackEvent('consultation_click', { button_text: a.textContent.trim().slice(0, 60) });
+  }
+}, true);

@@ -55,3 +55,5 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 - Speed: images below the first one on each page lazy-load; menu/footer logo now a 6KB file instead of 23KB at 1131px.
 - Still to do by Kallum: Google Business Profile checklist; guide.fitnessbyksr.co.uk certificate (GitHub Pages steps); send new photos.
 - Photos (2026-12-22): new homepage hero (kallum-with-client-pt-factory.webp); new photos on 6 blog cards and their share images. All resized, rotated, metadata stripped. Kallum confirmed all adults agreed. Photos of children deliberately left off the site (no written parental consent) - keep for social media only.
+- Enquiry tracking (2026-12-22): GA4 events for form sends, WhatsApp/phone/email taps, consultation buttons and guide sign-ups. Google Consent Mode added so Analytics only sets cookies after Accept (Decline previously did nothing). Privacy policy and banner wording updated. Kallum's GA setup steps: docs/analytics-setup.md.
+- Fixed Search Console "Duplicate unique property": homepage address had postalCode twice.

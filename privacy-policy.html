@@ -21,6 +21,7 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {analytics_storage: (function(){try{return localStorage.getItem('cookieConsent')==='accepted'?'granted':'denied'}catch(e){return 'denied'}})(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'});
     gtag('js', new Date());
     gtag('config', 'G-KC9K0EZBHC');
   </script>
@@ -71,7 +72,7 @@
 <section class="section">
   <div class="container" style="max-width: 740px;">
 
-    <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border);">Last updated: April 2026</p>
+    <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border);">Last updated: December 2026</p>
 
     <h2 style="font-size: 1.3rem; margin-bottom: 0.75rem;">1. Who we are</h2>
     <p style="margin-bottom: 2rem;">FitnessbyKSR is operated by Kallum Rolfe, a personal trainer based at The PT Factory, Denton, Manchester. We are the data controller for any personal data collected through this website.</p>
@@ -82,7 +83,7 @@
     <ul style="list-style: disc; padding-left: 1.5rem; color: var(--text-muted); line-height: 2; margin-bottom: 2rem;">
       <li><strong>Email sign-up (MailerLite):</strong> When you sign up for the free 5-day guide, we collect your first name and email address.</li>
       <li><strong>Contact form (Formspree):</strong> When you send a message via the contact page, we collect your name, email address, phone number, and message content.</li>
-      <li><strong>Cookies:</strong> We use functional cookies to improve your experience on the site (see section 6 below).</li>
+      <li><strong>Cookies:</strong> A cookie to remember your cookie choice, and Google Analytics cookies only if you accept them (see section 6 below).</li>
     </ul>
 
     <h2 style="font-size: 1.3rem; margin-bottom: 0.75rem;">3. How we use your data</h2>
@@ -108,9 +109,11 @@
     <h2 style="font-size: 1.3rem; margin-bottom: 0.75rem;">6. Cookies</h2>
     <p style="margin-bottom: 1rem;">This website uses the following cookies:</p>
     <ul style="list-style: disc; padding-left: 1.5rem; color: var(--text-muted); line-height: 2; margin-bottom: 1rem;">
-      <li><strong>cookieConsent</strong> - stores your cookie preference (Accept or Decline). This is a functional cookie and does not track you.</li>
+      <li><strong>cookieConsent</strong> - stores your cookie preference (Accept or Decline) in your browser. This is needed for the site to remember your choice and does not track you.</li>
+      <li><strong>Google Analytics (_ga, _ga_*)</strong> - only set if you click Accept. These help us understand how many people visit, which pages they read, and which pages lead to an enquiry (for example, sending the contact form or tapping the WhatsApp button). The information is anonymous and provided by Google. They last up to 2 years.</li>
     </ul>
-    <p style="margin-bottom: 2rem;">We do not currently use advertising cookies or third-party tracking cookies. If this changes, we will update this policy and ask for your consent again.</p>
+    <p style="margin-bottom: 1rem;">If you click Decline, Google Analytics cookies are not set. You can change your mind at any time by clearing this site's data in your browser, and the cookie banner will appear again.</p>
+    <p style="margin-bottom: 2rem;">We do not use advertising cookies.</p>
 
     <h2 style="font-size: 1.3rem; margin-bottom: 0.75rem;">7. How long we keep your data</h2>
     <p style="margin-bottom: 2rem;">We keep your email address and name for as long as you remain subscribed to our emails. You can unsubscribe at any time using the link at the bottom of any email. Contact form enquiries are kept for up to 12 months.</p>
