@@ -76,3 +76,4 @@ Working branch: `claude/website-2027`. **Nothing is published until Kallum says 
 - New reviews (2026-12-22): Em Rashi, Emily Nuttall, Mohammed Qureshi added (homepage carousel, Results grid now 6, gym anxiety page swaps Maria for Em, Services athlete card quote). Full text in docs/new-reviews-2026-12.md. Review count '26' not yet updated - waiting for Kallum's new total. Not yet published.
 - Review count updated 26 -> 29 everywhere (26 spots incl. homepage schema reviewCount, llms.txt). Kallum aims to get more in the next couple of weeks: update the count again before the next publish.
 - PUBLISHED 2026-12-22: deploy 6b2a692064a347100f7c55ee (new reviews, 29 count, athletes welcome). Live checks passed. Rollback: 'Website 2027 part 2' deploy.
+- PUBLISHED 2026-12-23: deploy 6b2badfb10d10ba6e3e14043 (phone hero photo, linked business data, Kallum credentials). Live checks passed. Nothing else waiting.
